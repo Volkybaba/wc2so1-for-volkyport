@@ -1,0 +1,3 @@
+Put your Wing Commander II: Special Operations 1 game files here.
+SO1.EXE goes at this folder root; the rest of the game files go in GAMEDAT/.
+Do NOT delete this folder.

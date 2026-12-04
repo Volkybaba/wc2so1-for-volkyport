@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<gameList>
+  <game>
+    <path>./Wing Commander 2 SO1.sh</path>
+    <name>Wing Commander II SO1</name>
+    <image>./wc2so1dos/wc2so1.png</image>
+    <desc>Wing Commander II: Special Operations 1 (1991). DOS version, bundled emulator. Game data not included.</desc>
+    <releasedate>1991</releasedate>
+    <developer>Origin Systems</developer>
+    <publisher>Origin Systems</publisher>
+    <genre>Space Combat Sim</genre>
+  </game>
+</gameList>

@@ -1,0 +1,40 @@
+{
+  "attr": {
+    "arch": [
+      "aarch64"
+    ],
+    "availability": "paid",
+    "desc": "Wing Commander II: Special Operations 1 (1991, Origin). DOS version running with the bundled emulator (no install needed). No game data included.",
+    "desc_md": null,
+    "exp": false,
+    "genres": [
+      "action",
+      "simulation"
+    ],
+    "image": {
+      "covers": [
+        "cover.png"
+      ],
+      "screenshot": "screenshot.png",
+      "thumbnail": null,
+      "video": null
+    },
+    "inst": "Requires your own Wing Commander II: Special Operations 1 game files. After installing the port, copy the game files into wc2so1dos/ (SO1.EXE at the folder root, the rest in wc2so1dos/GAMEDAT/). The emulator and its libraries are bundled; no apt install needed.",
+    "inst_md": null,
+    "min_glibc": "2.38",
+    "porter": [
+      "Volkan"
+    ],
+    "reqs": [],
+    "rtr": false,
+    "runtime": [],
+    "title": "Wing Commander II SO1"
+  },
+  "items": [
+    "WING COMMANDER II SO1.sh",
+    "wc2so1dos"
+  ],
+  "items_opt": [],
+  "name": "wc2so1.zip",
+  "version": 4
+}
