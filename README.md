@@ -2,6 +2,8 @@
 
 # Wing Commander II SO1
 
+![Screenshot](screenshot.png)
+
 ## TR
 
 Wing Commander II: Special Operations 1 (1991) — DOS surumu, pakete dahil emulator ile calisir, kurulum gerekmez. Oyun dosyalari pakete DAHIL DEGILDIR — kendi yasal kopyanizi kullanmalisiniz.
